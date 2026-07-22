@@ -1,0 +1,9 @@
+# Environment — copy .env.example → .env and fill in secrets
+.env
+
+# Go build output
+/url-shortener
+/server
+
+# macOS
+.DS_Store

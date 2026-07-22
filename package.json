@@ -1,0 +1,25 @@
+{
+  "name": "url-shortener",
+  "version": "1.0.0",
+  "description": "URL Shortener & Link Analytics service",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "better-sqlite3": "9.4.3",
+    "fastify": "4.26.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "7.6.8",
+    "@types/node": "20.11.30",
+    "fast-check": "3.17.2",
+    "ts-node": "10.9.2",
+    "typescript": "5.4.3",
+    "vitest": "1.4.0"
+  }
+}
